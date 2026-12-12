@@ -1,0 +1,229 @@
+.welcome {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+  padding: 28px;
+  border-radius: 18px;
+  color: var(--white);
+  background:
+    radial-gradient(circle at 90% 20%, rgba(255, 153, 51, 0.25), transparent 50%),
+    linear-gradient(150deg, var(--navy-900), var(--navy-700));
+}
+
+.welcome__title {
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+}
+
+.welcome__text {
+  margin-top: 4px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.welcome__date {
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 153, 51, 0.6);
+  border-radius: 999px;
+  color: var(--saffron-500);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.dash-section {
+  margin-top: 32px;
+}
+
+.dash-heading {
+  margin-bottom: 14px;
+  font-size: 1.15rem;
+  color: var(--navy-800);
+}
+
+.dash-footnote {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* Note under the stat cards (illustrative-deadline disclaimer) */
+.dash-footnote--stats {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 0 0 8px;
+}
+
+.dash-footnote--stats svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* ---------- Recommended next action ---------- */
+.next-action {
+  padding: 24px 26px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 6px solid var(--saffron-500);
+  border-radius: var(--radius);
+}
+
+.next-action__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.next-action__icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: var(--saffron-100);
+  color: var(--saffron-600);
+}
+
+.next-action__icon--ok {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.next-action__meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.next-action__service {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy-800);
+}
+
+.next-action__id {
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  word-break: break-all;
+}
+
+.next-action__badge {
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.next-action__expected {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.next-action__title {
+  margin-top: 16px;
+  font-size: 1.05rem;
+  color: var(--navy-800);
+}
+
+.next-action__text {
+  margin-top: 6px;
+  max-width: 760px;
+  font-size: 0.94rem;
+  color: var(--text);
+}
+
+.next-action__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.next-action__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.next-action__btn--outline {
+  background: transparent;
+  border-color: var(--navy-800);
+  color: var(--navy-800);
+}
+.next-action__btn--outline:hover {
+  background: var(--navy-800);
+  color: var(--white);
+}
+
+.next-action__btn--solid {
+  background: var(--saffron-500);
+  color: var(--navy-900);
+  box-shadow: 0 8px 20px rgba(255, 153, 51, 0.3);
+}
+.next-action__btn--solid:hover {
+  background: var(--saffron-600);
+  transform: translateY(-2px);
+}
+
+.next-action__btn:focus-visible {
+  outline: 3px solid var(--navy-700);
+  outline-offset: 2px;
+}
+
+.next-action__more {
+  margin-top: 14px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* "No overdue applications" variant */
+.next-action--clear {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border-left-color: var(--success);
+}
+
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    padding: 22px 18px;
+  }
+
+  .next-action {
+    padding: 20px 16px;
+  }
+
+  .next-action__actions .next-action__btn {
+    flex: 1 1 100%;
+  }
+}

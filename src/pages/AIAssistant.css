@@ -1,0 +1,563 @@
+/* ---------- Prototype banner ---------- */
+.ai-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  background: var(--saffron-100);
+  border: 1px solid var(--saffron-500);
+  border-radius: 10px;
+  font-size: 0.88rem;
+  color: var(--navy-800);
+}
+
+.ai-banner svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--saffron-600);
+}
+
+/* ---------- Chat shell ---------- */
+.ai-chat {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 240px);
+  height: calc(100dvh - 240px);
+  min-height: 520px;
+  max-height: 800px;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.ai-chat__head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  color: var(--white);
+  background:
+    radial-gradient(circle at 90% 20%, rgba(255, 153, 51, 0.25), transparent 50%),
+    linear-gradient(150deg, var(--navy-900), var(--navy-700));
+}
+
+.ai-chat__avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--saffron-500);
+  color: var(--navy-900);
+}
+
+.ai-chat__titles {
+  flex: 1;
+  min-width: 0;
+}
+
+.ai-chat__titles h2 {
+  font-size: 1.1rem;
+}
+
+.ai-chat__titles p {
+  font-size: 0.8rem;
+  color: var(--saffron-500);
+  font-weight: 600;
+}
+
+.ai-clear {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  color: var(--white);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.ai-clear:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.ai-clear:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ---------- Message log ---------- */
+.ai-log {
+  position: relative; /* lets the auto-scroll use offsetTop */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 20px;
+  overflow-y: auto;
+  background: var(--offwhite);
+}
+
+.ai-msg {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.ai-msg--user {
+  flex-direction: row-reverse;
+}
+
+.ai-msg__avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+.ai-msg--assistant .ai-msg__avatar {
+  background: var(--navy-800);
+  color: var(--saffron-500);
+}
+
+.ai-msg--user .ai-msg__avatar {
+  background: var(--saffron-500);
+  color: var(--navy-900);
+}
+
+.ai-msg__main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  max-width: min(760px, calc(100% - 46px));
+}
+
+.ai-msg--user .ai-msg__main {
+  align-items: flex-end;
+}
+
+.ai-bubble {
+  padding: 14px 16px;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.ai-msg--assistant .ai-bubble {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top-left-radius: 4px;
+  color: var(--text);
+}
+
+.ai-msg--user .ai-bubble {
+  background: var(--navy-800);
+  border-top-right-radius: 4px;
+  color: var(--white);
+  white-space: pre-wrap;
+}
+
+.ai-bubble > * + * {
+  margin-top: 10px;
+}
+
+.ai-msg__meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* The global stylesheet resets ul, so lists are styled explicitly. */
+.ai-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.ai-list--ul {
+  list-style: disc;
+}
+
+.ai-list--ol {
+  list-style: decimal;
+}
+
+.ai-list li + li {
+  margin-top: 4px;
+}
+
+.ai-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--saffron-100);
+  border-radius: 10px;
+  font-size: 0.83rem;
+  color: #7a4300;
+}
+
+.ai-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--saffron-600);
+}
+
+/* ---------- Application card ---------- */
+.ai-card {
+  padding: 16px;
+  background: var(--offwhite);
+  border: 1px solid var(--border);
+  border-left: 6px solid var(--navy-700);
+  border-radius: 12px;
+}
+
+.ai-card--overdue {
+  border-left-color: var(--danger);
+}
+.ai-card--on_track {
+  border-left-color: var(--saffron-500);
+}
+.ai-card--completed {
+  border-left-color: var(--success);
+}
+.ai-card--unknown {
+  border-left-color: var(--text-muted);
+}
+
+.ai-card__facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px 18px;
+  margin: 0;
+}
+
+.ai-card__facts dt {
+  margin-bottom: 2px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ai-card__facts dd {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--navy-800);
+}
+
+.ai-mono {
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.85rem;
+  word-break: break-all;
+}
+
+.ai-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.ai-flag--overdue {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+.ai-flag--on_track {
+  background: var(--saffron-100);
+  color: #a85a00;
+}
+.ai-flag--completed {
+  background: var(--success-bg);
+  color: #1f7a45;
+}
+.ai-flag--unknown {
+  background: var(--navy-100);
+  color: var(--navy-700);
+}
+
+.ai-card__action {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+}
+
+.ai-card__action-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--saffron-600);
+}
+
+.ai-card__action-title {
+  margin-top: 4px;
+  font-weight: 700;
+  color: var(--navy-800);
+}
+
+.ai-card__action-text {
+  margin-top: 2px;
+  font-size: 0.88rem;
+  color: var(--text);
+}
+
+/* ---------- Links and chips ---------- */
+.ai-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ai-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.ai-link--primary {
+  background: var(--saffron-500);
+  color: var(--navy-900);
+  box-shadow: 0 6px 16px rgba(255, 153, 51, 0.3);
+}
+
+.ai-link--primary:hover {
+  background: var(--saffron-600);
+  transform: translateY(-2px);
+}
+
+.ai-link--outline {
+  background: transparent;
+  border-color: var(--navy-800);
+  color: var(--navy-800);
+}
+
+.ai-link--outline:hover {
+  background: var(--navy-800);
+  color: var(--white);
+}
+
+.ai-followups__label {
+  margin-bottom: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ai-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ai-chip {
+  padding: 7px 14px;
+  background: var(--white);
+  border: 1.5px solid var(--navy-100);
+  border-radius: 999px;
+  color: var(--navy-800);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.ai-chip:hover {
+  border-color: var(--saffron-500);
+  background: var(--saffron-100);
+}
+
+/* ---------- Suggestions bar ---------- */
+.ai-suggest {
+  padding: 12px 16px;
+  background: var(--white);
+  border-top: 1px solid var(--border);
+}
+
+.ai-suggest__label {
+  margin-bottom: 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ai-suggest__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ---------- Input ---------- */
+.ai-input {
+  display: flex;
+  gap: 10px;
+  padding: 12px 16px 6px;
+  background: var(--white);
+}
+
+.ai-input input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 18px;
+  background: var(--offwhite);
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ai-input input:focus {
+  outline: none;
+  border-color: var(--saffron-500);
+  box-shadow: 0 0 0 3px rgba(255, 153, 51, 0.25);
+}
+
+.ai-send {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  background: var(--saffron-500);
+  border: none;
+  border-radius: 50%;
+  color: var(--navy-900);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.ai-send:hover:not(:disabled) {
+  background: var(--saffron-600);
+  transform: translateY(-2px);
+}
+
+.ai-send:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ai-input__hint {
+  padding: 0 16px 12px;
+  background: var(--white);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+/* ---------- Focus + utilities ---------- */
+.ai-chip:focus-visible,
+.ai-link:focus-visible,
+.ai-send:focus-visible,
+.ai-clear:focus-visible,
+.ai-log:focus-visible {
+  outline: 3px solid var(--navy-700);
+  outline-offset: 2px;
+}
+
+.ai-clear:focus-visible {
+  outline-color: var(--saffron-500);
+}
+
+.ai-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .ai-chat {
+    height: calc(100vh - 210px);
+    height: calc(100dvh - 210px);
+  }
+}
+
+@media (max-width: 640px) {
+  .ai-chat__head {
+    padding: 12px 14px;
+  }
+
+  .ai-clear span {
+    display: none;
+  }
+
+  .ai-clear {
+    padding: 8px;
+  }
+
+  .ai-log {
+    padding: 14px 12px;
+    gap: 14px;
+  }
+
+  .ai-msg__avatar {
+    display: none;
+  }
+
+  .ai-msg__main {
+    max-width: 94%;
+  }
+
+  .ai-bubble {
+    padding: 12px 13px;
+  }
+
+  .ai-card__facts {
+    grid-template-columns: 1fr;
+  }
+
+  /* Suggestions become one scrolling row to save space */
+  .ai-suggest__list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+  }
+
+  .ai-suggest__list .ai-chip {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-link,
+  .ai-send,
+  .ai-chip,
+  .ai-clear {
+    transition: none;
+  }
+}

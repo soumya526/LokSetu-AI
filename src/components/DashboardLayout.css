@@ -1,0 +1,98 @@
+/* Status colours are scoped to the dashboard so global styles stay untouched */
+.dash {
+  --success: #2e9e5b;
+  --success-bg: #e6f5ec;
+  --danger: #c62828;
+  --danger-bg: #fdecea;
+  --info: var(--navy-700);
+  --info-bg: var(--navy-100);
+
+  display: flex;
+  min-height: 100vh;
+  background: var(--offwhite);
+}
+
+.dash__main {
+  flex: 1;
+  min-width: 0; /* lets wide tables scroll instead of stretching the page */
+  display: flex;
+  flex-direction: column;
+}
+
+.dash__topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 68px;
+  padding: 0 32px;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.dash__title {
+  flex: 1;
+  font-size: 1.25rem;
+  color: var(--navy-800);
+}
+
+.dash__menu {
+  display: none;
+  padding: 6px;
+  border: none;
+  background: none;
+  color: var(--navy-800);
+  cursor: pointer;
+}
+
+.dash__user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dash__avatar {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--saffron-500);
+  color: var(--navy-900);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.dash__user-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--navy-800);
+}
+
+.dash__content {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+@media (max-width: 900px) {
+  .dash__menu {
+    display: block;
+  }
+
+  .dash__topbar {
+    padding: 0 16px;
+  }
+
+  .dash__user-name {
+    display: none;
+  }
+
+  .dash__content {
+    padding: 20px 16px 40px;
+  }
+}

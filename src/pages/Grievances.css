@@ -1,0 +1,532 @@
+/* ---------- Intro ---------- */
+.griev-intro {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 24px 28px;
+  border-radius: 18px;
+  color: var(--white);
+  background:
+    radial-gradient(circle at 90% 20%, rgba(255, 153, 51, 0.25), transparent 50%),
+    linear-gradient(150deg, var(--navy-900), var(--navy-700));
+}
+
+.griev-intro__icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--saffron-500);
+  color: var(--navy-900);
+}
+
+.griev-intro__title {
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+}
+
+.griev-intro__text {
+  margin-top: 2px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ---------- Success message ---------- */
+.griev-success {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px 18px;
+  background: var(--success-bg);
+  border: 1px solid #b7e0c6;
+  border-left: 6px solid var(--success);
+  border-radius: var(--radius);
+}
+
+.griev-success__icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--success);
+}
+
+.griev-success__body {
+  flex: 1;
+}
+
+.griev-success__title {
+  font-weight: 700;
+  color: #1f7a45;
+}
+
+.griev-success__text {
+  margin-top: 2px;
+  font-size: 0.93rem;
+  color: #2b5a3d;
+}
+
+.griev-success__close {
+  padding: 4px;
+  border: none;
+  background: none;
+  color: #2b5a3d;
+  cursor: pointer;
+}
+
+.griev-success__close:hover {
+  color: var(--navy-900);
+}
+
+/* ---------- Form card ---------- */
+.griev-card {
+  padding: 28px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.griev-card__title {
+  margin-bottom: 20px;
+  font-size: 1.15rem;
+  color: var(--navy-800);
+}
+
+.griev-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.griev-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.griev-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.griev-field label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--navy-800);
+}
+
+.griev-field__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.griev-field select,
+.griev-field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  background: var(--offwhite);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.griev-field textarea {
+  resize: vertical;
+  min-height: 140px;
+  line-height: 1.55;
+}
+
+.griev-field select:focus,
+.griev-field textarea:focus {
+  outline: none;
+  border-color: var(--saffron-500);
+  box-shadow: 0 0 0 3px rgba(255, 153, 51, 0.25);
+}
+
+.griev-field [aria-invalid='true'] {
+  border-color: var(--danger);
+  background: #fffafa;
+}
+
+.griev-error {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--danger);
+}
+
+.griev-hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.griev-hint svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* ---------- Selected application summary ---------- */
+.griev-selected {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px 20px;
+  margin: 0;
+  padding: 16px 18px;
+  background: var(--saffron-100);
+  border-left: 5px solid var(--saffron-500);
+  border-radius: 10px;
+}
+
+.griev-selected dt {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.griev-selected dd {
+  margin: 2px 0 0;
+  font-weight: 600;
+  color: var(--navy-800);
+  word-break: break-word;
+}
+
+.griev-overdue {
+  color: var(--danger) !important;
+}
+
+.griev-mono {
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.88rem;
+}
+
+/* ---------- Draft button + replace confirmation ---------- */
+.griev-draft-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 2px solid var(--navy-800);
+  border-radius: 999px;
+  color: var(--navy-800);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.griev-draft-btn:hover {
+  background: var(--navy-800);
+  color: var(--white);
+}
+
+.griev-confirm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  background: var(--saffron-100);
+  border: 1px solid var(--saffron-500);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--navy-800);
+}
+
+.griev-confirm__actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* ---------- Buttons ---------- */
+.griev-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.griev-btn--primary {
+  padding: 13px 28px;
+  background: var(--saffron-500);
+  color: var(--navy-900);
+  font-size: 1rem;
+  box-shadow: 0 8px 20px rgba(255, 153, 51, 0.35);
+}
+
+.griev-btn--primary:hover {
+  background: var(--saffron-600);
+  transform: translateY(-2px);
+}
+
+.griev-btn--danger-sm,
+.griev-btn--outline-sm {
+  padding: 6px 14px;
+  font-size: 0.84rem;
+}
+
+.griev-btn--danger-sm {
+  background: var(--navy-800);
+  color: var(--white);
+}
+
+.griev-btn--danger-sm:hover {
+  background: var(--navy-900);
+}
+
+.griev-btn--outline-sm {
+  background: transparent;
+  border-color: var(--navy-800);
+  color: var(--navy-800);
+}
+
+.griev-btn--outline-sm:hover {
+  background: var(--navy-800);
+  color: var(--white);
+}
+
+.griev-btn:focus-visible,
+.griev-draft-btn:focus-visible,
+.griev-success__close:focus-visible {
+  outline: 3px solid var(--navy-700);
+  outline-offset: 2px;
+}
+
+.griev-form__footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* ---------- History ---------- */
+.griev-history {
+  margin-top: 36px;
+}
+
+.griev-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-size: 1.15rem;
+  color: var(--navy-800);
+}
+
+.griev-heading svg {
+  color: var(--saffron-600);
+}
+
+.griev-table-wrap {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+.griev-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+
+.griev-table th {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 0.78rem;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background: #f6f3ea;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.griev-table td {
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.griev-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.griev-table tbody tr:hover {
+  background: #fcfaf5;
+}
+
+.griev-table__id {
+  font-weight: 700;
+  color: var(--navy-800);
+  white-space: nowrap;
+}
+
+.griev-table__service {
+  display: block;
+  font-weight: 600;
+  color: var(--navy-800);
+}
+
+.griev-table__appid {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.griev-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.griev-badge--info {
+  background: var(--navy-100);
+  color: var(--navy-700);
+}
+
+.griev-badge--warning {
+  background: var(--saffron-100);
+  color: #a85a00;
+}
+
+.griev-badge--success {
+  background: var(--success-bg);
+  color: #1f7a45;
+}
+
+.griev-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 40px 20px;
+  background: var(--white);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+}
+
+.griev-footnote {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.griev-footnote svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .griev-selected {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .griev-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .griev-card {
+    padding: 20px 16px;
+  }
+
+  .griev-intro {
+    padding: 20px 18px;
+  }
+
+  .griev-form__footer .griev-btn {
+    width: 100%;
+  }
+
+  /* History rows become cards */
+  .griev-table-wrap {
+    background: transparent;
+    border: none;
+    overflow: visible;
+  }
+
+  .griev-table thead {
+    display: none;
+  }
+
+  .griev-table,
+  .griev-table tbody,
+  .griev-table tr,
+  .griev-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .griev-table tr {
+    margin-bottom: 14px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .griev-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
+    text-align: right;
+  }
+
+  .griev-table td:last-child {
+    border-bottom: none;
+  }
+
+  .griev-table td::before {
+    content: attr(data-label);
+    flex-shrink: 0;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    text-align: left;
+  }
+
+  .griev-table__service,
+  .griev-table__appid {
+    text-align: right;
+  }
+}
+
+@media (max-width: 480px) {
+  .griev-selected {
+    grid-template-columns: 1fr;
+  }
+}

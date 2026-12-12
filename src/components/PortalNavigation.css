@@ -1,0 +1,138 @@
+.portal-nav {
+  position: relative;
+  z-index: 45;
+  background: #050e24;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--white);
+}
+
+.portal-nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+  min-height: 44px;
+}
+
+.portal-nav__label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--saffron-500);
+}
+
+.portal-nav__links ul {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.portal-nav__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.86rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.portal-nav__link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--white);
+}
+
+.portal-nav__link.is-active {
+  background: var(--saffron-500);
+  color: var(--navy-900);
+}
+
+.portal-nav__link:focus-visible,
+.portal-nav__toggle:focus-visible {
+  outline: 3px solid var(--saffron-500);
+  outline-offset: 2px;
+}
+
+.portal-nav__badge {
+  padding: 1px 7px;
+  border: 1px solid var(--saffron-500);
+  border-radius: 999px;
+  color: var(--saffron-500);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+/* On the saffron active pill the badge needs dark colours to stay readable */
+.portal-nav__link.is-active .portal-nav__badge {
+  border-color: var(--navy-900);
+  color: var(--navy-900);
+}
+
+.portal-nav__toggle {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 999px;
+  color: var(--white);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.portal-nav__toggle .is-flipped {
+  transform: rotate(180deg);
+}
+
+/* ---------- Mobile: links collapse into a dropdown ---------- */
+@media (max-width: 720px) {
+  .portal-nav__inner {
+    padding: 0 14px;
+  }
+
+  .portal-nav__toggle {
+    display: inline-flex;
+    margin: 6px 0;
+  }
+
+  .portal-nav__links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 10px 14px 14px;
+    background: #050e24;
+    border-bottom: 3px solid var(--saffron-500);
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.35);
+  }
+
+  .portal-nav__links.is-open {
+    display: block;
+  }
+
+  .portal-nav__links ul {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .portal-nav__link {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+  }
+}
