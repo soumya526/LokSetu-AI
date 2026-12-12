@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/loksetu-banner.png" width="100%" alt="LokSetu AI Banner">
+</p>
+
 # LokSetu AI
 <p align="center">
   <a href="https://lok-setu-ai-three.vercel.app">
