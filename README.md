@@ -1,16 +1,255 @@
-# React + Vite
+# LokSetu AI
+### Every Application Deserves Accountability.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+LokSetu AI is a citizen-centric public service accountability platform designed to make government service workflows more transparent, accessible, and understandable.
 
-Currently, two official plugins are available:
+It helps citizens apply for services, track application progress, understand delays, and prepare grievances when applications exceed their expected timelines.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Rather than simply digitising applications, LokSetu AI focuses on what happens **after an application is submitted**.
 
-## React Compiler
+> Making public service delivery more transparent, one application at a time.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## The Problem
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Citizens applying for government services often face challenges such as:
+
+- Limited clarity about application progress.
+- Uncertainty regarding expected processing timelines.
+- Repeated office visits and follow-ups.
+- Difficulty understanding delays and the next steps.
+- Lack of accessible guidance when an application gets stuck.
+
+The problem is not just delayed service. It is the lack of transparency and accountability during the waiting period.
+
+## Our Solution
+
+LokSetu AI introduces an accountability layer around public service applications.
+
+The platform connects three perspectives:
+
+1. **Citizen Portal:** Apply for services, track applications, understand delays, and prepare grievances.
+2. **Officer Dashboard:** Simulate application processing and status updates.
+3. **Public Accountability Dashboard:** Display aggregate application statistics and activity for transparency.
+
+## Key Features
+
+### 1. Citizen Dashboard
+- Overview of submitted applications.
+- Application status and progress tracking.
+- Quick access to important services.
+- Notifications and relevant updates.
+
+### 2. Application Tracking
+- Search applications using application ID or service name.
+- Filter applications based on their status.
+- Identify applications that exceed configured timelines.
+- Understand why an application has been flagged as overdue.
+
+### 3. Accountability Engine
+- Rule-based application deadline evaluation.
+- Detection of overdue applications.
+- Clear explanations of application status.
+- Identification of cases requiring further review.
+
+The engine flags potential delays; it does not automatically conclude that misconduct has occurred.
+
+### 4. Service Application and Draft Saving
+- Service application interface.
+- Save application drafts locally.
+- Resume incomplete applications.
+
+### 5. AI Assistance
+- Guided assistance for citizens.
+- Help understanding service requirements.
+- Guidance regarding application progress and grievances.
+
+**Current implementation:** The assistant uses predefined, rule-based responses. Live Gemini API integration is planned for a future version.
+
+### 6. Grievance Management
+- Prepare grievance drafts.
+- Associate grievances with applications.
+- Save grievance information locally.
+
+### 7. Officer Dashboard
+- Simulated officer-side application management.
+- Update application processing stages.
+- Maintain an activity history for application status changes.
+
+### 8. Public Accountability Dashboard
+- Aggregate application statistics.
+- Overview of application statuses.
+- Display simulated processing activity.
+- No personal citizen information is displayed in aggregate statistics.
+
+---
+
+## Application Workflow
+
+```text
+        CITIZEN
+           |
+           v
+   Apply for a Service
+           |
+           v
+   Track Application
+           |
+           v
+   Accountability Engine
+           |
+           v
+   Check Timeline & Status
+           |
+      +----+----+
+      |         |
+      v         v
+   On Track   Overdue
+      |         |
+      |         v
+      |    Explain Delay
+      |         |
+      |         v
+      |    Raise Grievance
+      |         |
+      +----+----+
+           |
+           v
+    Officer Dashboard
+           |
+           v
+    Status Updates
+           |
+           v
+  Public Transparency
+      Dashboard
+```
+
+---
+
+## Technology Stack
+
+### Implemented Prototype
+
+| Component | Technology |
+|---|---|
+| Frontend | React.js |
+| Build Tool | Vite |
+| Programming Language | JavaScript |
+| Styling | CSS |
+| Routing | React Router |
+| Icons | Lucide React |
+| Local Data Storage | Browser LocalStorage |
+| Version Control | Git and GitHub |
+
+### Proposed Future Technology Stack
+
+| Component | Proposed Technology |
+|---|---|
+| Backend | Supabase and Edge Functions |
+| Database | PostgreSQL |
+| AI Integration | Google Gemini API |
+| Authentication | Supabase Auth |
+| API Communication | REST APIs |
+| Offline Capabilities | IndexedDB and PWA |
+| Deployment | Vercel |
+
+*The proposed stack represents the planned architecture, not features already integrated into the current prototype.*
+
+---
+
+## Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/soumya526/LokSetu-AI.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd LokSetu-AI
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open the application**
+
+Visit the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173/
+```
+
+---
+
+## Important Limitations
+
+LokSetu AI is currently a functional hackathon prototype.
+
+- All application records and citizen information are fictional demonstration data.
+- No real government database or API is connected.
+- Officer-side processing is simulated.
+- Application deadlines are illustrative and configurable, not verified official service deadlines.
+- Local browser storage is used instead of a secure production database.
+- The AI assistant does not currently use a live LLM API.
+- Full Odia-language support and voice-based interaction have not yet been implemented.
+
+The prototype demonstrates the proposed workflow and accountability approach rather than a production-ready government integration.
+
+---
+
+## Future Scope
+
+Potential future enhancements include:
+
+- Integration with authorised government service APIs.
+- Live Google Gemini API integration for multilingual citizen assistance.
+- Complete Odia-language support.
+- Voice-based assistance for citizens with limited digital literacy.
+- Secure backend infrastructure and database integration.
+- Real-time notifications and application updates.
+- Verified service-specific deadlines and escalation rules.
+- Progressive Web App capabilities for improved accessibility and offline usage.
+
+---
+
+## Project Vision
+
+We believe citizens should not have to repeatedly visit offices or struggle to understand what is happening to their applications.
+
+LokSetu AI aims to make public service workflows more transparent by connecting application tracking, delay awareness, citizen assistance, and accountability in one platform.
+
+**Not just digitising applications, but making their progress more transparent and accountable.**
+
+---
+
+## Repository
+
+GitHub: https://github.com/soumya526/LokSetu-AI
+
+**Project:** LokSetu AI  
+**Domain:** Governance / Public Service Delivery  
+**Track:** Web2
