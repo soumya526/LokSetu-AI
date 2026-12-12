@@ -11,6 +11,44 @@
   <img src="https://img.shields.io/badge/Build-Vite-purple" />
   <img src="https://img.shields.io/badge/Track-Web2-orange" />
 </p>
+
+## Application Screenshots
+
+### 1. Landing Page
+<p align="center">
+  <img src="screenshots/01-home.png" width="90%" alt="LokSetu AI Landing Page">
+</p>
+
+### 2. Citizen Dashboard
+<p align="center">
+  <img src="screenshots/02-citizen-dashboard.png" width="90%" alt="Citizen Dashboard">
+</p>
+
+### 3. Application Tracking
+<p align="center">
+  <img src="screenshots/03-application-tracking.png" width="90%" alt="Application Tracking">
+</p>
+
+### 4. AI Assistant
+<p align="center">
+  <img src="screenshots/04-ai-assistant.png" width="90%" alt="AI Assistant">
+</p>
+
+### 5. Grievance Management
+<p align="center">
+  <img src="screenshots/05-grievances.png" width="90%" alt="Grievance Management">
+</p>
+
+### 6. Officer Dashboard
+<p align="center">
+  <img src="screenshots/06-officer-dashboard.png" width="90%" alt="Officer Dashboard">
+</p>
+
+### 7. Public Transparency Dashboard
+<p align="center">
+  <img src="screenshots/07-transparency-dashboard.png" width="90%" alt="Public Transparency Dashboard">
+</p>
+
 ### Every Application Deserves Accountability.
 
 LokSetu AI is a citizen-centric public service accountability platform designed to make government service workflows more transparent, accessible, and understandable.
