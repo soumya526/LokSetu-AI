@@ -1,4 +1,16 @@
 # LokSetu AI
+<p align="center">
+  <a href="https://lok-setu-ai-three.vercel.app">
+    <strong>🚀 View Live Demo</strong>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Deployed-success" />
+  <img src="https://img.shields.io/badge/Frontend-React-blue" />
+  <img src="https://img.shields.io/badge/Build-Vite-purple" />
+  <img src="https://img.shields.io/badge/Track-Web2-orange" />
+</p>
 ### Every Application Deserves Accountability.
 
 LokSetu AI is a citizen-centric public service accountability platform designed to make government service workflows more transparent, accessible, and understandable.
