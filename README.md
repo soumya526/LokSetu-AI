@@ -16,37 +16,37 @@
 
 ### 1. Landing Page
 <p align="center">
-  <img src="screenshots/01-home.png" width="90%" alt="LokSetu AI Landing Page">
+  <img src="screenshots/01-home.png" width="90%" alt="Landing Page">
 </p>
 
 ### 2. Citizen Dashboard
 <p align="center">
-  <img src="screenshots/02-citizen-dashboard.png" width="90%" alt="Citizen Dashboard">
+  <img src="screenshots/02-citizendashboard.png" width="90%" alt="Citizen Dashboard">
 </p>
 
 ### 3. Application Tracking
 <p align="center">
-  <img src="screenshots/03-application-tracking.png" width="90%" alt="Application Tracking">
+  <img src="screenshots/03-applcationtracking.png" width="90%" alt="Application Tracking">
 </p>
 
 ### 4. AI Assistant
 <p align="center">
-  <img src="screenshots/04-ai-assistant.png" width="90%" alt="AI Assistant">
+  <img src="screenshots/04-aiassistant.png" width="90%" alt="AI Assistant">
 </p>
 
-### 5. Grievance Management
+### 5. Officer Dashboard
 <p align="center">
-  <img src="screenshots/05-grievances.png" width="90%" alt="Grievance Management">
+  <img src="screenshots/05-officerdashboard.png" width="90%" alt="Officer Dashboard">
 </p>
 
-### 6. Officer Dashboard
+### 6. Public Transparency Dashboard
 <p align="center">
-  <img src="screenshots/06-officer-dashboard.png" width="90%" alt="Officer Dashboard">
+  <img src="screenshots/06-transparencydashboard.png" width="90%" alt="Transparency Dashboard">
 </p>
 
-### 7. Public Transparency Dashboard
+### 7. Grievance Management
 <p align="center">
-  <img src="screenshots/07-transparency-dashboard.png" width="90%" alt="Public Transparency Dashboard">
+  <img src="screenshots/07-grievances.png" width="90%" alt="Grievance Management">
 </p>
 
 ### Every Application Deserves Accountability.
